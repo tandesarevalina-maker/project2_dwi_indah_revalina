@@ -1,0 +1,45 @@
+#project2
+#nama : dwi indah revalina 
+#kelas : SI A 
+#NIM : 05301425011
+
+#pindah folder ke dalam sistem file linux
+cd 
+https://drive.google.com/drive/folders/1mPapADZ-gzO-D6VX2BV6n0hKx1tbccSm
+
+#membuat direktori baru 
+mkdir reva 
+https://drive.google.com/drive/folders/1JRVsrvFIXv4Yfjo4sdllRwVQqPD0qyok
+
+#masuk ke direktori
+cd reva/
+https://drive.google.com/drive/folders/1LPyh0iBEknSvU3h0oJ_uSzBK2BUeaHt0
+
+#membuat file bernama backup.sh
+nano backup.sh 
+https://drive.google.com/drive/folders/1HjmaXFuYZYkFtYT0EK3KLImSfY8n9f5Q
+
+#memberi izin eksekusi pada file backup.sh
+chmod +x backup.sh
+https://drive.google.com/drive/folders/1d_XbR0JY7eTOazYxGjgz8-RRzQTXfhrU
+
+#membuat direktori baru bernama project file management
+mkdir project_file_management
+https://drive.google.com/drive/folders/1ODboWRDHGIdlhrAS8_m10YZkywoFQDWa
+
+#masuk ke direktori project file management 
+cd project_file_management
+https://drive.google.com/drive/folders/12Ea7gsrd02RoPzBrRzq6uXLkz4UuwKUm
+
+#membuat file baru 
+touch file{1..10}.pdf
+touch file{1..10}.txt
+https://drive.google.com/drive/folders/162opWHOUp_JAhCXNzngRd_mDK1lLLc3Y
+
+#keluar dari direktori project file management 
+cd ..
+https://drive.google.com/drive/folders/12Ea7gsrd02RoPzBrRzq6uXLkz4UuwKUm
+
+#menjalankan file script 
+./backup.sh
+https://drive.google.com/drive/folders/1E-jWlo508UtkAsZQigMIjg-ajHg8vq1F
